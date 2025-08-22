@@ -1,0 +1,17 @@
+div{
+    display: flex;
+    flex-direction: column;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 1rem;
+}
+
+
+.form{
+    padding-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+
+.space{
+    margin-bottom: 1.5rem;
+}
